@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>TIDEWHEEL GP — the harbour floods the shortcut every lap: 8 named racers, 3 tide-flipped laps, 12 harbour items, 14 sectors</title>
+<meta name="description" content="A kart racer on a tidal harbour circuit. Low tide opens the Dockside Shortcut, high tide drowns it and opens the Canal Ramp — and the tide flips every lap. 8 named racers, 12 harbour items, drift-charged Tide Boost.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b3954;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #game { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: pointer; }
+  #touch { position: fixed; inset: auto 0 0 0; display: none; justify-content: space-between;
+    padding: 0 8px 16px; pointer-events: none; z-index: 5; }
+  #touch .cluster { display: flex; gap: 7px; pointer-events: none; }
+  #touch button { pointer-events: auto; width: min(68px, 13.5vw); height: min(68px, 13.5vw); border-radius: 50%;
+    border: 3px solid rgba(255,210,63,.8); background: rgba(20,33,61,.72); color: #fff;
+    font-size: 26px; font-weight: 800; touch-action: none; -webkit-user-select: none; user-select: none; }
+  #touch button:active { background: rgba(239,71,111,.85); }
+  @media (pointer: coarse) { #touch.on { display: flex; } }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="TIDEWHEEL GP tidal harbour kart racer"></canvas>
+<div id="touch" aria-hidden="true">
+  <div class="cluster">
+    <button id="t-left" aria-label="Steer left">◀</button>
+    <button id="t-right" aria-label="Steer right">▶</button>
+  </div>
+  <div class="cluster">
+    <button id="t-item" aria-label="Use item">⚓</button>
+    <button id="t-drift" aria-label="Drift">≋</button>
+    <button id="t-brake" aria-label="Brake">▼</button>
+    <button id="t-gas" aria-label="Accelerate">▲</button>
+  </div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
