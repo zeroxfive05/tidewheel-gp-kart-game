@@ -1,8 +1,8 @@
 # TIDEWHEEL GP — the harbour floods the shortcut every lap
 
-[![make.fun rank](https://make.fun/badge/rank/best-kart-racer-game-20261222-1600/zeroxfive05/tidewheel-gp-kart-game?ref=pkrvv9ny)](https://make.fun/competitions/best-kart-racer-game-20261222-1600?ref=pkrvv9ny)
-[![make.fun reward](https://make.fun/badge/reward/best-kart-racer-game-20261222-1600/zeroxfive05/tidewheel-gp-kart-game?ref=pkrvv9ny)](https://make.fun/competitions/best-kart-racer-game-20261222-1600?ref=pkrvv9ny)
-[![make.fun competition](https://make.fun/badge/competition/best-kart-racer-game-20261222-1600/zeroxfive05/tidewheel-gp-kart-game?ref=pkrvv9ny)](https://make.fun/competitions/best-kart-racer-game-20261222-1600?ref=pkrvv9ny)
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![make.fun rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/zeroxfive05/tidewheel-gp-kart-game/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![make.fun reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/zeroxfive05/tidewheel-gp-kart-game/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 Entered in the [Best Kart Racer Game competition on make.fun](https://make.fun/competitions/best-kart-racer-game-20261222-1600?ref=pkrvv9ny).
 
